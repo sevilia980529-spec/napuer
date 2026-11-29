@@ -255,6 +255,11 @@
       .product .tags { margin: 16px 0 0; font-size: 13.5px; letter-spacing: 0.14em; color: var(--ink-soft); }
       .product .price { margin: 18px 0 0; font-family: var(--latin); font-size: 21px; letter-spacing: 0.1em; color: var(--ink); }
       .product .price .p-note { font-family: var(--serif); font-size: 13.5px; letter-spacing: 0.14em; color: var(--ink-soft); margin-left: 10px; }
+      .brew-mini { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); }
+      .brew-mini .bm-row { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; font-size: 13.5px; line-height: 1.65; letter-spacing: 0.05em; }
+      .brew-mini .bm-label { color: var(--gold); font-size: 12px; letter-spacing: 0.28em; font-weight: 600; flex: none; }
+      .brew-mini .bm-params { color: var(--ink); }
+      .brew-mini .bm-tip { margin: 6px 0 0; font-size: 12.5px; line-height: 1.6; letter-spacing: 0.04em; color: var(--ink-soft); }
       @media (max-width: 760px) {
         .product { grid-template-columns: 1fr; gap: 22px; }
         .product:nth-child(even) figure { order: 0; }
@@ -311,6 +316,25 @@
       .brew-steps .n { font-family: var(--latin); color: var(--gold); font-size: 15px; letter-spacing: 0.2em; min-width: 30px; }
       .brew-steps .s-zh { font-weight: 600; letter-spacing: 0.26em; white-space: nowrap; }
       .brew-steps .s-note { color: var(--ink-soft); font-size: 14.5px; }
+
+      /* ---------- pu'er briefly ---------- */
+      #puer { padding-top: clamp(64px, 10vh, 104px); padding-bottom: clamp(64px, 10vh, 104px); }
+      .puer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 52px; margin-top: 46px; text-align: left; }
+      .puer-item h3 { font-size: 16px; font-weight: 600; letter-spacing: 0.22em; margin: 0 0 8px; }
+      .puer-item p { margin: 0; font-size: 14.5px; line-height: 1.78; color: var(--ink-soft); letter-spacing: 0.03em; }
+      .puer-faq { margin-top: 38px; padding-top: 30px; border-top: 1px solid var(--line); text-align: left; }
+      .puer-faq h3 { font-size: 16px; font-weight: 600; letter-spacing: 0.22em; margin: 0 0 18px; }
+      .faq-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 36px; }
+      .faq-item .q { font-weight: 600; font-size: 14.5px; letter-spacing: 0.06em; margin: 0 0 4px; }
+      .faq-item .a { margin: 0; font-size: 14px; line-height: 1.7; color: var(--ink-soft); letter-spacing: 0.03em; }
+      @media (max-width: 760px) {
+        .puer-grid { grid-template-columns: 1fr; gap: 24px; margin-top: 36px; }
+        .faq-grid { grid-template-columns: 1fr; gap: 16px; }
+        .puer-faq { margin-top: 30px; padding-top: 24px; }
+      }
+      body.en .puer-item h3, body.en .puer-faq h3 { letter-spacing: 0.1em; }
+      body.en .brew-mini .bm-label { letter-spacing: 0.14em; }
+      body.en .brew-mini .bm-params, body.en .brew-mini .bm-tip { letter-spacing: 0.02em; }
 
       /* ---------- buy ---------- */
       #buy { background: var(--paper-2); }
@@ -425,6 +449,10 @@
               <p class="p-desc">每天早上那一杯。古树普洱，装进网纱小袋，热水一冲就是一杯。</p>
               <p class="tags">杯泡 · 20包/盒 · 5g/包</p>
               <p class="price">$128</p>
+              <div class="brew-mini">
+                <div class="bm-row"><span class="bm-label">冲泡</span><span class="bm-params">1 包 / 200ml / 90–95°C / 2–3 分钟（杯泡；可加冰做冷泡）</span></div>
+                <p class="bm-tip">参数是起点，不是规则。太苦了？缩短时间，或少放一点叶。</p>
+              </div>
             </div>
           </article>
           <article class="product rv">
@@ -435,6 +463,10 @@
               <p class="p-desc">一颗一泡。古树茶揉成一颗龙珠，盖碗一冲，慢慢化开。</p>
               <p class="tags">盖碗/壶泡 · 12颗/盒 · 7–8g/颗</p>
               <p class="price">$158</p>
+              <div class="brew-mini">
+                <div class="bm-row"><span class="bm-label">冲泡</span><span class="bm-params">1 颗 / 150ml / 95°C / 洗茶 10 秒倒掉，首泡 15 秒，之后每泡 +5 秒，8 泡以上</span></div>
+                <p class="bm-tip">参数是起点，不是规则。太苦了？缩短时间，或少放一点叶。</p>
+              </div>
             </div>
           </article>
           <article class="product rv">
@@ -445,6 +477,10 @@
               <p class="p-desc">一枚一泡，随身带。薄薄一枚小圆饼，整颗丢进盖碗就是一泡。</p>
               <p class="tags">整颗冲泡 · 20枚/盒 · 约7g/枚</p>
               <p class="price">$168</p>
+              <div class="brew-mini">
+                <div class="bm-row"><span class="bm-label">冲泡</span><span class="bm-params">1 枚 / 150ml / 95°C / 洗茶 10 秒倒掉，首泡 15 秒，之后每泡 +5 秒</span></div>
+                <p class="bm-tip">参数是起点，不是规则。太苦了？缩短时间，或少放一点叶。</p>
+              </div>
             </div>
           </article>
           <article class="product rv">
@@ -455,6 +491,10 @@
               <p class="p-desc">撬一块，慢慢喝。3×3格栅压出一道山脊，掰下一格就是一泡。</p>
               <p class="tags">撬取冲泡 · 3砖/盒 · 每砖约60g</p>
               <p class="price">$188</p>
+              <div class="brew-mini">
+                <div class="bm-row"><span class="bm-label">冲泡</span><span class="bm-params">1 格（约 7g）/ 150ml / 95°C / 洗茶 10 秒倒掉，首泡 15 秒，之后每泡 +5 秒</span></div>
+                <p class="bm-tip">参数是起点，不是规则。太苦了？缩短时间，或少放一点叶。</p>
+              </div>
             </div>
           </article>
           <article class="product rv">
@@ -466,6 +506,10 @@
               <p class="tags">撬取冲泡 · 150g/饼 · 品鉴/收藏/送礼</p>
               <p class="price">$1,080 <span class="p-note">单饼</span></p>
               <p class="price">$2,880 <span class="p-note">三山礼盒</span></p>
+              <div class="brew-mini">
+                <div class="bm-row"><span class="bm-label">冲泡</span><span class="bm-params">5g / 100ml / 95°C / 洗茶 10 秒倒掉后盖盖静置片刻，首泡 10–15 秒，之后每泡 +5 秒，10 泡以上</span></div>
+                <p class="bm-tip">参数是起点，不是规则。太苦了？缩短时间，或少放一点叶。</p>
+              </div>
             </div>
           </article>
         </div>
@@ -528,6 +572,43 @@
             <li><span class="n">03</span><span class="s-zh">出汤</span><span class="s-note">沿壁注水，出汤入公道杯，茶汤才匀。</span></li>
             <li><span class="n">04</span><span class="s-zh">分杯</span><span class="s-note">自公道杯分入品杯，七分满。</span></li>
           </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 普洱茶科普 -->
+    <section id="puer">
+      <div class="wrap">
+        <div class="wrap-narrow rv">
+          <p class="en-label">Pu'er, Briefly</p>
+          <h2>普洱茶，简单说</h2>
+          <p class="lead">纳只做生普。下面几句，是我们自己一直这样喝、这样存的。</p>
+        </div>
+        <div class="puer-grid rv">
+          <div class="puer-item">
+            <h3>生普与熟普</h3>
+            <p>纳只做生普。生普是晒青毛茶直接压制，靠时间慢慢转化；熟普是人工渥堆，加速发酵。纳的五款，全是生普。</p>
+          </div>
+          <div class="puer-item">
+            <h3>怎么做出来的</h3>
+            <p>采摘：一芽二叶，手工采。摊晾：鲜叶摊开，散去水分。杀青：铁锅炒制，留住香气。揉捻：揉成条索。晒青：竹席日晒，自然干燥。蒸压：蒸软后，石磨压制成形。</p>
+          </div>
+          <div class="puer-item">
+            <h3>怎么撬饼</h3>
+            <p>茶针沿饼边插入，顺着茶层轻轻撬开，别压碎。龙珠、小圆饼、方砖不用撬，直接取用。</p>
+          </div>
+          <div class="puer-item">
+            <h3>怎么存</h3>
+            <p>20–25°C，湿度 60–70%，通风透气，放在阴凉干燥处。不要密封塑料袋，不要放冰箱。纸包本身会呼吸。</p>
+          </div>
+        </div>
+        <div class="puer-faq rv">
+          <h3>常问三则</h3>
+          <div class="faq-grid">
+            <div class="faq-item"><p class="q">为什么要洗茶？</p><p class="a">醒茶，去掉浮尘。第一泡倒掉，不喝。</p></div>
+            <div class="faq-item"><p class="q">一饼能泡几泡？</p><p class="a">工夫泡 10 泡以上，叶底还可以煮。</p></div>
+            <div class="faq-item"><p class="q">茶饼上的白点是什么？</p><p class="a">手工饼的自然痕迹，不是发霉。</p></div>
+          </div>
         </div>
       </div>
     </section>
@@ -726,7 +807,31 @@
           "即将开通": "Coming Soon",
           "即将上线": "Coming Soon",
           "云南 · YUNNAN": "YUNNAN, CHINA",
-          "© 2026 纳 NA · 古树普洱": "© 2026 NA · Ancient Tree Pu'er"
+          "© 2026 纳 NA · 古树普洱": "© 2026 NA · Ancient Tree Pu'er",
+          "冲泡": "Brew",
+          "1 包 / 200ml / 90–95°C / 2–3 分钟（杯泡；可加冰做冷泡）": "1 bag / 200 ml / 90–95°C / 2–3 min (cup brew; add ice for cold brew)",
+          "1 颗 / 150ml / 95°C / 洗茶 10 秒倒掉，首泡 15 秒，之后每泡 +5 秒，8 泡以上": "1 pearl / 150 ml / 95°C / Rinse 10 sec and discard, first infusion 15 sec, +5 sec each after, 8+ infusions",
+          "1 枚 / 150ml / 95°C / 洗茶 10 秒倒掉，首泡 15 秒，之后每泡 +5 秒": "1 cake / 150 ml / 95°C / Rinse 10 sec and discard, first infusion 15 sec, +5 sec each after",
+          "1 格（约 7g）/ 150ml / 95°C / 洗茶 10 秒倒掉，首泡 15 秒，之后每泡 +5 秒": "1 square (about 7 g) / 150 ml / 95°C / Rinse 10 sec and discard, first infusion 15 sec, +5 sec each after",
+          "5g / 100ml / 95°C / 洗茶 10 秒倒掉后盖盖静置片刻，首泡 10–15 秒，之后每泡 +5 秒，10 泡以上": "5 g / 100 ml / 95°C / Rinse 10 sec and discard, rest covered briefly, first infusion 10–15 sec, +5 sec each after, 10+ infusions",
+          "参数是起点，不是规则。太苦了？缩短时间，或少放一点叶。": "A starting point, not a rule. Too bitter? Shorten the time, or use a little less leaf.",
+          "普洱茶，简单说": "Pu'er, Briefly",
+          "纳只做生普。下面几句，是我们自己一直这样喝、这样存的。": "Na makes only raw pu'er. What follows is simply how we brew and keep it ourselves.",
+          "生普与熟普": "Raw & Ripe",
+          "纳只做生普。生普是晒青毛茶直接压制，靠时间慢慢转化；熟普是人工渥堆，加速发酵。纳的五款，全是生普。": "Na makes only raw pu'er. Raw pu'er is sun-dried leaf pressed as it is, changing slowly with time; ripe pu'er is pile-fermented to speed the process. All five of ours are raw.",
+          "怎么做出来的": "How It Is Made",
+          "采摘：一芽二叶，手工采。摊晾：鲜叶摊开，散去水分。杀青：铁锅炒制，留住香气。揉捻：揉成条索。晒青：竹席日晒，自然干燥。蒸压：蒸软后，石磨压制成形。": "Picking: one bud and two leaves, by hand. Withering: fresh leaves spread to lose moisture. Fixing: wok-fired to hold the aroma. Rolling: twisted into strands. Sun-drying: dried on bamboo under the sun. Pressing: steamed soft, then stone-pressed into shape.",
+          "怎么撬饼": "Breaking a Cake",
+          "茶针沿饼边插入，顺着茶层轻轻撬开，别压碎。龙珠、小圆饼、方砖不用撬，直接取用。": "Slide a tea needle in from the edge and lift gently along the layers — don't crush the leaf. Pearls, small cakes and bricks need no prying; take them as they are.",
+          "怎么存": "How to Store It",
+          "20–25°C，湿度 60–70%，通风透气，放在阴凉干燥处。不要密封塑料袋，不要放冰箱。纸包本身会呼吸。": "Keep at 20–25°C and 60–70% humidity, in a cool, dry, airy place. No sealed plastic bags, no fridge. The paper wrap breathes on its own.",
+          "常问三则": "Three Questions",
+          "为什么要洗茶？": "Why rinse the leaves?",
+          "醒茶，去掉浮尘。第一泡倒掉，不喝。": "To wake the tea and clear surface dust. The first pour is discarded, not drunk.",
+          "一饼能泡几泡？": "How many infusions from one cake?",
+          "工夫泡 10 泡以上，叶底还可以煮。": "Gongfu style, ten infusions and more — the spent leaves can still be simmered.",
+          "茶饼上的白点是什么？": "What are the white flecks on a cake?",
+          "手工饼的自然痕迹，不是发霉。": "Natural marks from hand-pressing — not mould."
         };
         var ALT_EN = {
           "纳 NA 品牌标志：山形、叶片与 NA 字母": "The NA mark: mountain lines, a leaf, and the letters NA",
