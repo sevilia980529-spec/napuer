@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="纳 NA — 溯源 / Trace your tea。每一饼茶，都有自己的记录。" />
+    <title>溯源 · Trace your tea — 纳 NA</title>
+    <style>
+      /* Palette copied from the live homepage (site-deploy/index.html :root):
+         paper #f4eee0, green #103328 / deep #0a251c, gold #b08d3c, ink #22302a.
+         Standalone file on purpose: no external images, so /trace works even
+         before the 31 MB homepage is touched. */
+      :root {
+        --paper: #f4eee0; --paper-2: #ece3cd; --ink: #22302a; --ink-soft: #55604f;
+        --green: #103328; --green-deep: #0a251c; --gold: #b08d3c; --gold-soft: #c8ab6d;
+        --line: rgba(16, 51, 40, 0.16); --card: #f8f3e6; --on-green: #efe7d2;
+        --serif: "Noto Serif SC", "Songti SC", serif;
+        --latin: "Cormorant Garamond", "Noto Serif SC", serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 16px; line-height: 1.9; -webkit-font-smoothing: antialiased; }
+      a { color: inherit; }
+      .top { background: var(--green-deep); color: var(--on-green); padding: 18px clamp(20px, 4vw, 48px); display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+      .top .brand { font-size: 20px; font-weight: 600; letter-spacing: .35em; text-decoration: none; }
+      .top .brand span { font-family: var(--latin); font-size: 13px; letter-spacing: .3em; opacity: .75; margin-left: 10px; }
+      .top a.back { font-size: 14px; letter-spacing: .2em; text-decoration: none; opacity: .85; }
+      .wrap { max-width: 760px; margin: 0 auto; padding: clamp(32px, 6vw, 72px) clamp(20px, 4vw, 32px) 80px; }
+      .en-label { font-family: var(--latin); letter-spacing: .32em; text-transform: uppercase; color: var(--gold); font-size: 13px; margin: 0 0 8px; }
+      h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.3; margin: 0 0 12px; font-weight: 600; }
+      .lead { color: var(--ink-soft); margin: 0 0 32px; }
+      .record { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 24px clamp(18px, 4vw, 32px); }
+      .record-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+      .record-head .r-title { font-size: 18px; font-weight: 600; }
+      .sample-tag { border: 1px solid var(--gold); color: var(--gold); font-size: 12px; letter-spacing: .15em; padding: 3px 10px; border-radius: 999px; }
+      dl { margin: 0; }
+      .row { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .row:last-child { border-bottom: 0; }
+      dt { color: var(--ink-soft); font-size: 14px; }
+      dt span { display: block; font-family: var(--latin); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; opacity: .75; }
+      dd { margin: 0; text-align: right; }
+      dd.sample { color: var(--ink-soft); }
+      .tree { margin-top: 40px; }
+      .tree h2 { font-size: 22px; margin: 0 0 8px; }
+      .tree p { color: var(--ink-soft); margin: 0 0 12px; }
+      .tree .placeholder { border: 1px dashed var(--gold-soft); border-radius: 4px; padding: 20px; color: var(--ink-soft); font-size: 14px; }
+      .note { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 20px; color: var(--ink-soft); font-size: 14px; }
+      .slogan { text-align: center; margin-top: 56px; color: var(--green); }
+      .slogan .zh { font-size: 20px; letter-spacing: .3em; }
+      .slogan .en { font-family: var(--latin); letter-spacing: .2em; font-size: 14px; opacity: .8; }
+      footer { text-align: center; color: var(--ink-soft); font-size: 13px; padding: 0 20px 40px; }
+      @media (prefers-color-scheme: dark) {
+        :root { --paper: #0d231b; --paper-2: #0a1f17; --ink: #ece3cb; --ink-soft: #a9a58d; --card: #123024; --line: rgba(236, 227, 203, 0.16); }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">纳 NA <span>ANCIENT-TREE PU'ER</span></a>
+      <a class="back" href="/">← 回首页 · Home</a>
+    </header>
+    <main class="wrap">
+      <p class="en-label">Traceability</p>
+      <h1>溯源 / Trace your tea</h1>
+      <p class="lead">每一饼茶，都有自己的记录。扫码看到的，就是这盒茶从哪座山、哪棵树来。<br />
+      Every cake has its own record. Scan the code and see the mountain — and the tree — your tea came from.</p>
+
+      <section class="record" aria-label="溯源记录示例">
+        <div class="record-head">
+          <span class="r-title">溯源记录 · Record</span>
+          <span class="sample-tag">示例 · Sample</span>
+        </div>
+        <dl>
+          <div class="row"><dt>批次<span>Batch</span></dt><dd class="sample">示例批次</dd></div>
+          <div class="row"><dt>山头<span>Mountain</span></dt><dd class="sample">示例山头</dd></div>
+          <div class="row"><dt>采摘年份<span>Harvest</span></dt><dd class="sample">示例年份</dd></div>
+          <div class="row"><dt>原料等级<span>Leaf Grade</span></dt><dd class="sample">示例等级</dd></div>
+          <div class="row"><dt>树的编号<span>Tree No.</span></dt><dd class="sample">示例编号</dd></div>
+          <div class="row"><dt>工艺<span>Craft</span></dt><dd>摊晾 · 杀青 · 揉捻 · 晒青 · 石磨压制</dd></div>
+          <div class="row"><dt>仓储<span>Storage</span></dt><dd class="sample">示例仓储</dd></div>
+        </dl>
+      </section>
+
+      <section class="tree">
+        <h2>那棵树 · The tree</h2>
+        <p>等去西双版纳拍回来，这里放古树照片与树龄——只写核实过的数字，核实不了先空着，不编。</p>
+        <div class="placeholder">
+          待补充：古树全景（横 + 竖）、纳牌子特写、树干、树叶、山林环境；树龄只写核实过的数字。<br />
+          To be added after the Xishuangbanna shoot: photos of the tree, the NA plaque on it, trunk, leaves, surrounding forest; age only when verified.
+        </div>
+      </section>
+
+      <p class="note">以上为示例版式——正式发售时，每一饼都有它自己的真实记录。<br />
+      Sample layout — when the tea is on sale, every cake carries its own real record.</p>
+
+      <div class="slogan">
+        <p class="zh">纳承山野&ensp;聚岁留香</p>
+        <p class="en">Nature's gift, aged with time.</p>
+      </div>
+    </main>
+    <footer>© 2026 纳 NA · 古树普洱 — napuer.com</footer>
+  </body>
+</html>

@@ -349,6 +349,9 @@
       @media (max-width: 640px) { .flow .arrow { display: none; } .step { width: 50%; padding-bottom: 22px; } }
       .pay-note { margin-top: 54px; font-size: 15px; letter-spacing: 0.3em; color: var(--ink-soft); }
       .pay-note b { color: var(--gold); font-weight: 600; }
+      .pay-block { margin-top: 54px; }
+      .pay-block p { margin: 12px auto 0; font-size: 14px; line-height: 1.9; letter-spacing: 0.05em; color: var(--ink-soft); max-width: 660px; }
+      .pay-block p:first-child { margin-top: 0; }
 
       /* ---------- closing / footer ---------- */
       .closing {
@@ -633,11 +636,15 @@
           <div class="arrow" aria-hidden="true">→</div>
           <div class="step"><div class="s-n">02</div><div class="s-t">确认溯源</div><div class="s-d">看批次与记录</div></div>
           <div class="arrow" aria-hidden="true">→</div>
-          <div class="step"><div class="s-n">03</div><div class="s-t">付款</div><div class="s-d">在线完成</div></div>
+          <div class="step"><div class="s-n">03</div><div class="s-t">付款</div><div class="s-d">PayPal 发票付款</div></div>
           <div class="arrow" aria-hidden="true">→</div>
           <div class="step"><div class="s-n">04</div><div class="s-t">发货</div><div class="s-d">妥善包装寄出</div></div>
         </div>
-        <p class="pay-note">在线支付 <b>即将开通</b></p>
+        <div class="pay-block">
+          <p>选好产品后，我们发一张 PayPal 发票到你的邮箱，点链接用卡或 PayPal 余额付款，不用有 PayPal 账号。</p>
+          <p>运费与时效（新加坡 / 马来西亚，顺丰国际标快）：1–2 天到；一盒约 ¥300–360（含燃油附加费）。$128–$188 四款寄新加坡免 GST；$1,080 单饼约 $100 GST、$2,880 三山礼盒约 $262 GST。高价礼盒建议走包税到门（DDP），下单时确认。</p>
+          <p>第一单先走 PayPal 发票；收到发票后再付款，付款后我们按顺丰发货并给你单号。</p>
+        </div>
       </div>
     </section>
 
@@ -818,6 +825,10 @@
           "妥善包装寄出": "Carefully packed and sent",
           "在线支付": "Online payment",
           "即将开通": "Coming Soon",
+          "PayPal 发票付款": "PayPal invoice",
+          "选好产品后，我们发一张 PayPal 发票到你的邮箱，点链接用卡或 PayPal 余额付款，不用有 PayPal 账号。": "We send a PayPal invoice to your email. Pay by card or PayPal balance from the link — no PayPal account needed.",
+          "运费与时效（新加坡 / 马来西亚，顺丰国际标快）：1–2 天到；一盒约 ¥300–360（含燃油附加费）。$128–$188 四款寄新加坡免 GST；$1,080 单饼约 $100 GST、$2,880 三山礼盒约 $262 GST。高价礼盒建议走包税到门（DDP），下单时确认。": "Shipping & timing (Singapore / Malaysia, SF International Express): 1–2 days; about ¥300–360 per box including fuel surcharge. The four $128–$188 teas are exempt from Singapore GST; the $1,080 single cake is about $100 GST and the $2,880 three-cake box about $262. For the two high-value boxes, duties-paid delivery (DDP) is recommended — confirmed at checkout.",
+          "第一单先走 PayPal 发票；收到发票后再付款，付款后我们按顺丰发货并给你单号。": "First orders are paid by PayPal invoice. We ship by SF Express after payment and send you the tracking number.",
           "即将上线": "Coming Soon",
           "云南 · YUNNAN": "YUNNAN, CHINA",
           "© 2026 纳 NA · 古树普洱": "© 2026 NA · Ancient Tree Pu'er",
